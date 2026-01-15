@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - U.E.F Dolores Sucre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="banner-video">
+        <video autoplay muted loop playsinline class="video-fondo">
+            <source src="banner.mp4" type="video/mp4">
+        </video>
+        <div class="capa-azul"></div>
+        <div class="texto-banner">
+            <h1>UNIDAD EDUCATIVA FISCAL "DOLORES SUCRE"</h1>
+            <p>Identidad Institucional</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="identidad.html">Identidad</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="actividades.html">Actividades</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+        </ul>
+    </nav>
+<button id="botonMusica" style="padding: 10px 20px; cursor: pointer;">
+    Quiero musica de fondo 🎵
+</button>
+
+<button id="botonPausa" style="padding: 10px 20px; cursor: pointer;" onclick="desactivarMusica()">
+    No deseo muchas gracias
+</button>
+
+<audio id="miAudio">
+    <source src="reik.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio>
+
+    <script>
+    // Seleccionamos el audio y los dos botones por su ID único
+    const musica = document.getElementById('miAudio');
+    const btnPlay = document.getElementById('botonMusica');
+    const btnStop = document.getElementById('botonPausa');
+
+    // Acción para el botón de PLAY
+    btnPlay.addEventListener('click', function() {
+        musica.play();
+    });
+
+    // Acción para el botón de PAUSA
+    btnStop.addEventListener('click', function() {
+        musica.pause();
+    });
+</script>
+
+    <main>
+        <h2>Galería Institucional</h2>
+        <p style="text-align: center; font-size: 1.2rem; margin-bottom: 30px;">
+            Explora las instalaciones y momentos destacados de nuestra comunidad educativa.
+        </p>
+<style>
+  .tabla-galeria {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Mantiene las celdas del mismo ancho */
+  }
+  .tabla-galeria td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #eee;
+  }
+  .tabla-galeria img {
+    width: 100%;      /* La imagen ocupa el ancho de la celda */
+    max-width: 150px; /* Pero no crece más de 150px */
+    height: 150px;    /* Altura fija */
+    object-fit: cover; /* Recorta la imagen para que llene el cuadro sin deformarse */
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+  }
+</style>
+
+<table class="tabla-galeria">
+  <tr>
+    <td><img src="amigos.jpeg" alt="Compañeros"style="max-width: 400px; display: block; margin: auto;"><br>Amigos</td>
+    <td><img src="do.jpeg" alt="Colegio"style="max-width: 400px; display: block; margin: auto;"><br>Colegio</td>
+    <td><img src="lo.jpeg" alt="Estudiantes"style="max-width: 400px; display: block; margin: auto;"><br>Estudiantes</td>
+    <td><img src="res.jpeg" alt="Inst."style="max-width: 400px; display: block; margin: auto;"><br>Institucion</td>
+    <td><img src="su.jpeg" alt="Cole"style="max-width: 400px; display: block; margin: auto;"><br>Colegio Dolores S.</td>
+  </tr>
+  
+  <tr>
+    <td><img src="cre.jpeg" alt="Identidad"style="max-width: 400px; display: block; margin: auto;"><br>Identidad</td>
+    <td><img src="na.jpeg" alt="Sucre"style="max-width: 400px; display: block; margin: auto;"><br>Estudiantes </td>
+    <td><img src="sa.jpeg" alt="Dolores"style="max-width: 400px; display: block; margin: auto;"><br>Dolorino</td>
+    <td><img src="bri.jpeg" alt="Bachillerato"style="max-width: 400px; display: block; margin: auto;"><br>Dolores Sucre</td>
+    
+  </tr>
+</table>
+       
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Colegio Dolores Sucre - Guayaquil, Ecuador</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
